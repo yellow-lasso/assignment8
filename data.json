@@ -1,0 +1,13 @@
+[
+    {
+        "representative": "Sam Altman",
+        "trade_date": "2025-5-19",
+        "disclosure_date": "2026-12-05",
+        "ticker": "RICH",
+        "asset_type": "STOCK",
+        "transaction_type": "TRADE",
+        "amount_min": "250000000",
+        "amount_max": "500000000",
+        "source": "NASDAQ"
+    }
+]
